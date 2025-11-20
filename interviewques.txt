@@ -1,0 +1,26 @@
+programs faced for Honerywell 
+1)linux internals-context switcing ,algorithms
+2)wap to create 3 objects and it should be thread safe
+3)storage classes in c
+4)how u will restrict the extern variable scope to not access to other files?ans make that variable as static
+5)wap arr[100]={1,2,3,4,5,...100] print numbers having incremental gap like 1+2+3+4+5+
+#include <stdio.h>
+
+int main() {
+    int arr[100];
+    
+    // initialize array with values 1 to 100
+    for (int i = 0; i < 100; i++) {
+        arr[i] = i + 1;
+    }
+
+    int sum = 0;
+
+    // print cumulative sums
+    for (int i = 0; i < 100; i++) {
+        sum += arr[i];
+        printf("%d ", sum);
+    }
+
+    return 0;
+}
